@@ -41,7 +41,6 @@ abstract: >
 keywords:
   - Social Networks
   - Marital Status
-license: "CC BY"
 copyright: 
   holder: Stone Neilon
   year: 2026
