@@ -1,11 +1,11 @@
 ---
-title: "PSCI 2075 - Quantitive Research Methods - Fall 2024"
+title: "PSCI 2075 - Quantitative Research Methods - Fall 2024"
 description: "Professor: Steven Beard. This is Stone's central hub for PSCI 2075 recitations."
 author:
   - name: Stone Neilon
     url: https://stoneneilon.github.io/
     orcid: 0009-0006-6026-4384
-    affiliation: PhD student of political science @ The University of Colorado Boulder
+    affiliation: PhD candidate in political science @ The University of Colorado Boulder
     affiliation-url: https://www.colorado.edu/polisci/people/graduate-students/stone-neilon
 date: 08-26-2024
 categories: [Fall, 2024, Methods] # self-defined categories

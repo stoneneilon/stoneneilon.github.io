@@ -4,3 +4,13 @@
 .Ruserdata
 
 /.quarto/
+
+# Old build output and system files
+/_site/
+.DS_Store
+
+# Originals kept locally, not used by the site
+/IMG_0091.jpeg
+/IMG_0123.jpeg
+/IMG_6311.jpeg
+/mars.html

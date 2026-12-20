@@ -5,7 +5,7 @@ author:
   - name: Stone Neilon
     url: https://stoneneilon.github.io/
     orcid: 0009-0006-6026-4384
-    affiliation: PhD student of political science @ The University of Colorado Boulder
+    affiliation: PhD candidate in political science @ The University of Colorado Boulder
     affiliation-url: https://www.colorado.edu/polisci/people/graduate-students/stone-neilon
 date: 05-15-2024
 categories: [Spring, 2024, American] # self-defined categories
@@ -276,6 +276,174 @@ In summary, "Courts: A Comparative and Political Analysis" by Martin Shapiro exp
 # Week 3: Judicial Independence
 
 ## [North, Douglass, and Barry Weingast. 1989. "Constitutions and Commitment: The Evolution of Institutions Governing Public Choice in Seventeenth-Century England", *Journal of Economic History*](https://drive.google.com/file/d/1PArVjIxu3VFU5z5AgAvQGI9J4CA5OKxo/view?usp=sharing)
+
+-   One of my favorite.
+
+### Background:
+
+-   The sovereign needs to be constrained as they will almost inevitably revise rules in their favor which in turn lowers economic investment and return.
+
+-   "For economic growth to occur the sovereign or government must not merely establish the relevant set of rights, but must make a *credible commitment* to them."
+
+    -   a credible commitment is established in two ways:
+
+        -   a precedent of "responsible behavior"
+
+            -   the is somewhat laughable and certainly rare, although there is some evidence of it in the American context at least (see Washington among others)
+
+            -   Further, the founding fathers seem to emphasize the the importance of virtue in their conception of Republicanism, this will ward off encroachment of the sovereign -- See Gordon Wood.
+
+            -   But there's even then so many flaws with this perspective and is simply not enough to maintain a rule of law.
+
+        -   The second: being constrained to obey a set of rules that do not permit leeway for violating commitments.
+
+            -   they focus on this one.
+
+-   Setting: Seventeenth-century England--the Glorious Revolution
+
+-   The Glorious Revoluton prodiuces:
+
+    -   a Parliament with a central role alongside the Crown
+
+    -   An independent Judiciary
+
+-   Early seventeenth century: fiscal needs lead to arbitrary governance -- "to expropriation of wealth through redefinition of rights in the sovereign's favor. This led ultimately to civil war."
+
+-   Roadmap:
+
+    -   Authors define the problem the designers of the new instutions sought to solve (control over arbitrary and confiscatory power by the crown)
+
+    -   How institutional changes altered the incentives of government actors in a manner desired by the winners of the Revolution.
+
+        -   Explicit limits on the Crown's ability unilaterally to alter the terms of its agreements played a key role here, for after the Glorious Revolution the Crown had to obtain Parliamentary assent to changes in its agreements
+
+        -   the winners were the WHIGS!
+
+    -   The rules did not provide incentives for parliament to act irresponsibly later on.
+
+-   Use capital as evidence
+
+### The role of political institutions and the constitution
+
+-   how much coercive power of government is a central problem in history
+
+-   Why not just use force (violence) all the time to extract surplus?
+
+    -   striking a bargain with constituents can improve revenue but this alone isn't enough to maintain consistant behavior.
+
+-   Problems of compliance can be reduced or eliminated when the institutions are carefully chosen so as to match the anticipated incentive problems
+
+    -   more likely to result in complex bargains that prevent abuse of control by the state.
+
+    -   "To succeed in this role, a constitution must arise from the bargaining context between the state and constituents such that its provisions carefully match the potential enforcement problems among the relevant parties. The constitution must be self-enforcing in the sense that the major parties to the bargain must have an incentive to abide by the bargain after it is made."
+
+-   Crown would need money and start demanding money in all sorts of ways. They followed their short term interests.
+
+-   crown was fucking up everything basically in the quest for short term gain.
+
+-   In exchange for grants, Parliament demanded conditions and limits on the king's power that he was unwilling to accept. Parliamentary interests thereby exacerbated the problem they were attempting to eliminate. Withholding funds worsened the Crown's fiscal problems and intensified its search for alternative sources of revenue.
+
+-   The increased requests for money from the parliament brought about greater demand for the Crown to respect traditional property rights and institutions.
+
+    -   crown said fuck off.
+
+-   Three elements of the royal powers and institutions were central to the Crown's success:
+
+    -   source of power for the Crown was the royal perogative.
+
+        -   Crown rules were enforced, not through the common law court system, but through the prerogative courts and included the power to suspend laws and to dispense with laws for specific individuals
+
+    -   The Star Chamber: combining legislative, executive, and judicial powers, played a key role. On issues concerning prerogative, the Star Chamber had come to have final say, and could in certain circumstances reverse judgments against the Crown.
+
+    -   Crown was personally responsible for day-to-day government operations, it paid the judges, who served as its pleasure.
+
+        -   Stuarts used their power over judges to influence their judgments.
+
+        -   Common law was usually against the King but he could issue procolamtions and alter the jurisdiction -- to the star chamber.
+
+-   People mad = civil war.
+
+    -   opposition abolishes the Star Chamber in 1641. This also puts all cases involving property to be tried as common law.
+
+    -   also abolition of the monarchy and the house of lords. However monarchy was restored in 1660\--England was back under the Stuarts control
+
+        -   power encroachment comes back...aka...arbitrary power.
+
+        -   James II fucks up and pisses everyone off and causes his own constituents to join the opposition (whigs) to remove him in the Glorious Revolution of 1688.
+
+### Institutional Changes Following The Glorious Revolution
+
+-   Need to understand what the Stuarts were fucking up to understand what new institutions the parliamentary sought to solve.
+
+-   The **main features of the institutional revolution are as follows:**
+
+    -   the Revolution initiated the era of parliamentary "supremacy".
+
+        -   It was now the "king in Parliament," not the king alone. Parliamentary supremacy established a permanent role for Parliament in the on-going management of the government and hence placed a direct check on the Crown. The Crown no longer called or disbanded Parliament at its discretion alone.
+
+    -   Parliament also gained a central role in financial matters. Can now have exclusive authority to raise new taxes. Crown's source of revenue was also limited. Crown **needed to establish successful relations with Parliamnet to achieve its own goals.**
+
+        -   also gained veto powers over expenditures, and the right to audit; constraining the Crown.
+
+    -   Change to royal prerogative powers. independence of judiciary and crown as assured.
+
+        -   judges could only be removed for bad behavior. instead of at kings pleasure. The supremacy of the common law courts, was thereby assured.
+
+    -   Political rights were seen as a key element of protection against arbitrary violations of economic rights. The Stuarts had violated the personal liberties of their oppenents (excessive bail, no writ Habeas Corpus) as a means of raising the cost of opposition, reducing the arbitrary powers of the Crown resulted not only in more secure economic liberties and property rights, but in political liberties and rights as well.
+
+-   **What creates the glue for these changes to "stick"??**
+
+    -   FIRST: the successful dethroning of Charles I and later, James II established a credible threat to the Crown regarding future irresponsible behavior.
+
+    -   SECOND: Parliament did not assume the sole position of power within the government. While substantial constraints were placed on the king, these did not reduce him to a figurehead.
+
+### The Glorious Revolution and England's Credible Commitment to Secure Rights
+
+-   Why didn't the parliament just act like the king?
+
+    -   "Higher costs due to uncertainty and growing private returns reduced industry demands for regulation and control in Engalnd. All this strengthened the emergent constitutional democracy, which created conditions making rent-seeking activity on the part of both monarch and merchants more costly. When the locus of power to rent-seeking shifted from the monarch to Parliament...the costs of supply regulation through legislative enactment rose."
+
+        -   the natural diversity in a legislature raises the cost of supplying private benefits in the form of favorable regulation.
+
+    -   the new constitutional settlement endowed several actors with veto p\[owers, and thus created the beginnings of a division or separation of powers. Required cooperation between these divisions of power.
+
+        -   "The crown demands, the Commons grants, and the Lords assent to the grant."
+
+-   The creation of a politically indepnednet judiciary greatly expanded the government's ability credibly to promise to honor its agreements, that is, to bond itself. By limiting the ability of the government to renege on its agreements, the courts played a central role in assuring a commitment to secure rights. This commitment substantially improved the government's ability to raise money through loans.
+
+### The Fiscal Revolution
+
+-   Glorious revolution helped government borrowing.
+
+-   Pre rev. government did not honor its terms of loans.
+
+-   A bank formed and the bank could not lend the Crown money or purchase any Crown lands without explicit consent of Parliament.
+
+    -   the government had thus created an additional, private constraint on its future behavior by making it difficult to utilize funds of a current loan if it failed to honor its previous obligations.
+
+-   Gov expenditures grew a lot. Mainly cause of a war with France. But also the government's ability to tap the resources of society increased.
+
+-   The new institutional underpinnings of public finance provided a clear and dramatic credible commitment that the government would honor its promises and maintain the existing pattern of rights.
+
+### Implications for Private Capital Markets
+
+-   **THESIS:** our thesis is that the credible commitment by the government to honor its financial agreements was part of a larger commitment to secure private rights.
+
+-   Rule of Law and codified and self-enforcing institutions = increased confidence in system = more money.
+
+-   growth and development of banks.
+
+### Conclusion
+
+-   Had a standing army existed in Engalnd, likely a different story would have emerged.
+
+-   enodgenous institution created.
+
+-   the emergence of political and civil liberties was inextricably linked with economic freedom.
+
+    -   protection of political liberties emerged as a component of the political protection of economic rights.
+
+-   fundamental institutions of representative government--an explict set of multiple veto points along with the primacy of the common law courts over economic affairs--are intimiately related to the struggle for control over governmental power.
 
 ## [Ferejohn, John. 1999. "Independent Judges, Dependent Judiciary: Explaining Judicial Independence", *Southern California Law Review*](https://drive.google.com/file/d/1hSfqyIZbdEymjt36yC_MWwR7nyRzPm5r/view?usp=sharing)
 

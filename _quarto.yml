@@ -1,6 +1,23 @@
 project:
   type: website
   output-dir: docs
+  # Quarto 1.4 still publishes pages marked `draft: true` (it only hides them
+  # from listings), so anything that should stay private is excluded here.
+  render:
+    - "*.qmd"
+    - "!/about.qmd"
+    - "!/blog.qmd"
+    - "!/posts.qmd"
+    - "!/posts/"
+    - "!/research/test/"
+    - "!/research/final_core/"
+    - "!/notes/Book_Notes/"
+    - "!/notes/Campaigns_Elections/"
+    - "!/notes/Networks/"
+    - "!/notes/Networks_POLNET/"
+    - "!/notes/diss_notes/"
+    - "!/notes/graph_learning_polnet/"
+    - "!/notes/spatio_tempo_workshop/"
 
 website:
     title: "Stone Neilon"
@@ -20,7 +37,7 @@ website:
 format:
   html:
     theme: 
-      light: [cosmo, theme.scss]
+      light: cosmo
       dark: [cosmo, theme-dark.scss]
     css: styles.css
     toc: true

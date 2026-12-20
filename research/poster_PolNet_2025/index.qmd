@@ -44,7 +44,7 @@ csl: ajps.csl
 link-citations: true
 draft: false
 citation: 
-  url: https://stoneneilon.github.io/research/polnet_2025
+  url: https://stoneneilon.github.io/research/poster_PolNet_2025/
 ---
 
 # Read Me

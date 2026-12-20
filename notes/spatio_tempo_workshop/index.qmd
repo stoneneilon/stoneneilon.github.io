@@ -5,12 +5,12 @@ author:
   - name: Stone Neilon
     url: https://stoneneilon.github.io/
     orcid: 0009-0006-6026-4384
-    affiliation: PhD student of political science @ The University of Colorado Boulder
+    affiliation: PhD candidate in political science @ The University of Colorado Boulder
     affiliation-url: https://www.colorado.edu/polisci/people/graduate-students/stone-neilon
 date: 07-10-2025
 categories: [Other] # self-defined categories
 citation: 
-  url: https://stoneneilon.github.io/notes/American_Behavior/
+  url: https://stoneneilon.github.io/notes/spatio_tempo_workshop/
 image: brain.jpg
 draft: true # setting this to `true` will prevent your post from appearing on your listing page until you're ready!
 ---

@@ -1,6 +1,6 @@
 ---
 title: Walkability and Voter Turnout
-description: "Walkability and Voter Turnout ASPA Draft"
+description: "Walkability and Voter Turnout APSA Draft"
 date: 2025-09-11
 published-title: Walkability and Voter Turnout
 engine: knitr
@@ -39,7 +39,7 @@ copyright:
 link-citations: true
 draft: false
 citation: 
-  url: https://stoneneilon.github.io/research/final_walkability
+  url: https://stoneneilon.github.io/research/final_Walkability/
 ---
 
 ```{css, echo=FALSE}

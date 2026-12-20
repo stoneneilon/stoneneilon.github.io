@@ -367,7 +367,7 @@ window.Quarto = {
   <div class="quarto-title-meta-contents">
         <p class="affiliation">
             <a href="https://www.colorado.edu/polisci/people/graduate-students/stone-neilon">
-            PhD student of political science @ The University of Colorado Boulder
+            PhD candidate in political science @ The University of Colorado Boulder
             </a>
           </p>
       </div>
@@ -1000,7 +1000,7 @@ F-statistic:   576 on 1 and 2199 DF,  p-value: &lt; 2.2e-16</code></pre>
 <span id="cb3-17"><a href="#cb3-17" aria-hidden="true" tabindex="-1"></a>  <span class="fu">theme_minimal</span>()</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 <div class="cell-output cell-output-stderr">
 <pre><code>Warning: Using `size` aesthetic for lines was deprecated in ggplot2 3.4.0.
-ℹ Please use `linewidth` instead.</code></pre>
+i Please use `linewidth` instead.</code></pre>
 </div>
 <div class="cell-output cell-output-stderr">
 <pre><code>Warning: Removed 9 rows containing missing values or values outside the scale range
@@ -1736,14 +1736,14 @@ ln(\lambda) = \beta_0 +\beta_1x_1+...\beta_ix_i
 <div class="cell-output cell-output-stdout">
 <pre><code>netflix.has
    0    1 
-3513 6487 </code></pre>
+3526 6474 </code></pre>
 </div>
 <div class="sourceCode cell-code" id="cb53"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb53-1"><a href="#cb53-1" aria-hidden="true" tabindex="-1"></a>netflix.poi <span class="ot">&lt;-</span> <span class="fu">rpois</span>(sample<span class="sc">*</span><span class="fu">mean</span>(netflix.has), <span class="at">lambda =</span> <span class="dv">2</span>)</span>
 <span id="cb53-2"><a href="#cb53-2" aria-hidden="true" tabindex="-1"></a><span class="fu">table</span>(netflix.poi)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>netflix.poi
-   0    1    2    3    4    5    6    7    8    9   11 
- 890 1729 1755 1185  581  242   75   22    6    1    1 </code></pre>
+   0    1    2    3    4    5    6    7    8 
+ 876 1759 1736 1231  535  238   74   22    3 </code></pre>
 </div>
 <div class="sourceCode cell-code" id="cb55"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb55-1"><a href="#cb55-1" aria-hidden="true" tabindex="-1"></a>netflix.has[netflix.has <span class="sc">==</span> <span class="dv">1</span>] <span class="ot">&lt;-</span> <span class="cn">NA</span> <span class="co"># b/c 1 means you're in Poisson </span></span>
 <span id="cb55-2"><a href="#cb55-2" aria-hidden="true" tabindex="-1"></a>netflix.has <span class="ot">&lt;-</span> <span class="fu">na.omit</span>(netflix.has)</span>
@@ -1751,8 +1751,8 @@ ln(\lambda) = \beta_0 +\beta_1x_1+...\beta_ix_i
 <span id="cb55-4"><a href="#cb55-4" aria-hidden="true" tabindex="-1"></a><span class="fu">table</span>(combined)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>combined
-   0    1    2    3    4    5    6    7    8    9   11 
-4403 1729 1755 1185  581  242   75   22    6    1    1 </code></pre>
+   0    1    2    3    4    5    6    7    8 
+4402 1759 1736 1231  535  238   74   22    3 </code></pre>
 </div>
 <div class="sourceCode cell-code" id="cb57"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb57-1"><a href="#cb57-1" aria-hidden="true" tabindex="-1"></a><span class="fu">par</span>(<span class="at">mfrow =</span> <span class="fu">c</span>(<span class="dv">1</span>,<span class="dv">2</span>))</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 </div>
@@ -2580,11 +2580,11 @@ Var(\hat{\beta}) = (X'X)^{-1}X'\Omega X(X'X)^{-1}
   author = {Neilon, Stone},
   title = {Data {Comps} {Prep}},
   date = {2024-05-15},
-  url = {https://stoneneilon.github.io/notes/Data_comps/},
+  url = {https://stoneneilon.github.io/notes/data_comps/},
   langid = {en}
 }
 </code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-neilon2024" class="csl-entry quarto-appendix-citeas" role="listitem">
-Neilon, Stone. 2024. <span>“Data Comps Prep.”</span> May 15, 2024. <a href="https://stoneneilon.github.io/notes/Data_comps/">https://stoneneilon.github.io/notes/Data_comps/</a>.
+Neilon, Stone. 2024. <span>“Data Comps Prep.”</span> May 15, 2024. <a href="https://stoneneilon.github.io/notes/data_comps/">https://stoneneilon.github.io/notes/data_comps/</a>.
 </div></div></section></div></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
 window.document.addEventListener("DOMContentLoaded", function (event) {
