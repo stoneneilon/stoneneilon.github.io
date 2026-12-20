@@ -1,10 +1,11 @@
 ---
-title: "Marital Transitions and Political Behavior"
-date: 2026-04-23
+title: "Relationships, Networks, and Political Behavior"
+date: 2026-08-28
 engine: knitr
 freeze: false
 cv:
-  pdf: "Paper__Political_Implications_of_Divorce (1).pdf"
+  pdf: "Relationships_Networks_and_Political_Behavior_Aug_2026.pdf"
+  pdf_spring_2026: "Paper__Political_Implications_of_Divorce (1).pdf"
   poster: "EPVOB_2026_Poster (1).pdf"
 categories: [Paper, Poster, Spring, Summer 2026] 
 author:
@@ -79,20 +80,46 @@ citation:
 }
 ```
 
-# Paper for WPSA & MPSA
+# Version history
+
+This project has developed over several drafts. The current version is first, and earlier versions are kept below.
+
+| Version | Title | Presented at |
+|:--|:----|:--|
+| [August 2026 (current)](Relationships_Networks_and_Political_Behavior_Aug_2026.pdf) | Relationships, Networks, and Political Behavior | APSA 2026 |
+| [May 2026 (poster)](<EPVOB_2026_Poster (1).pdf>) | Marital Status and Social Networks | EPVOB 2026 |
+| [Spring 2026 (earlier draft)](<Paper__Political_Implications_of_Divorce (1).pdf>) | Marital Status Change and Political Behavior | WPSA & MPSA 2026 |
+
+# Current paper: APSA, August 2026
 
 ```{=html}
 <iframe src="`r rmarkdown::metadata$cv$pdf`" 
+        title="Current paper, August 2026"
         width="100%" 
         height="1000px"
         style="border: 0.5px">
 </iframe>
 ```
-# Poster for EPVOB
+
+# Earlier version: Poster for EPVOB
 
 ```{=html}
 <iframe src="`r rmarkdown::metadata$cv$poster`"
+        title="EPVOB 2026 poster"
+        loading="lazy"
         width="100%"
+        height="1000px"
+        style="border: 0.5px">
+</iframe>
+```
+
+# Earlier version: Paper for WPSA & MPSA
+
+```{=html}
+<iframe src="`r rmarkdown::metadata$cv$pdf_spring_2026`" 
+        title="Earlier draft, spring 2026"
+        loading="lazy"
+        width="100%" 
         height="1000px"
         style="border: 0.5px">
 </iframe>
