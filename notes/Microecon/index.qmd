@@ -11,6 +11,8 @@ date: 01-14-2025
 categories: [Fall, 2025, Methods] # self-defined categories
 citation: 
   url: https://stoneneilon.github.io/notes/Microecon/
+image: pigeon.jpg
+image-alt: "The is this a pigeon meme: a man gestures at a butterfly, captioned Is this causality?"
 draft: false # setting this to `true` will prevent your post from appearing on your listing page until you're ready!
 ---
 

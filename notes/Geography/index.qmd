@@ -11,6 +11,8 @@ date: 01-14-2025
 categories: [Fall, 2025, Methods] # self-defined categories
 citation: 
   url: https://stoneneilon.github.io/notes/Geography/
+image: always_has_been.jpg
+image-alt: "Two astronauts looking at Earth. One asks if it is all polygons, the other says always has been"
 draft: false # setting this to `true` will prevent your post from appearing on your listing page until you're ready!
 ---
 

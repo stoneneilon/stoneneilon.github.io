@@ -11,6 +11,8 @@ date: 01-14-2025
 categories: [Fall, 2025, Methods] # self-defined categories
 citation: 
   url: https://stoneneilon.github.io/notes/Experiments/
+image: scientist.jpg
+image-alt: "Willem Dafoe smiling, with the something of a scientist myself caption"
 draft: false # setting this to `true` will prevent your post from appearing on your listing page until you're ready!
 ---
 
