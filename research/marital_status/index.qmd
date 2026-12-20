@@ -46,8 +46,6 @@ copyright:
   year: 2026
 link-citations: true
 draft: false
-citation: 
-  url: https://stoneneilon.github.io/research/marital_status
 ---
 
 ```{css, echo=FALSE}
